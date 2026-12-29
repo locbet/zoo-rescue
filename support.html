@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zoo Rescue – Hỗ Trợ | Support</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #f4f9f4; color: #2d3a2d; line-height: 1.7;
+  }
+  header {
+    background: linear-gradient(135deg, #2e6b2c 0%, #4a8c52 100%);
+    padding: 40px 24px; text-align: center; color: white;
+  }
+  header h1 { font-size: 2.2rem; margin-bottom: 8px; }
+  header p { opacity: .85; font-size: 1rem; }
+  .badge {
+    display: inline-block; background: rgba(255,255,255,.2);
+    border-radius: 20px; padding: 4px 16px; margin-top: 12px;
+    font-size: .88rem;
+  }
+  .container { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+  h2 {
+    font-size: 1.3rem; color: #2e6b2c; margin: 32px 0 10px;
+    padding-bottom: 6px; border-bottom: 2px solid #d4e8d4;
+  }
+  p, li { margin-bottom: 10px; color: #3a4a3a; }
+  ul { padding-left: 22px; }
+  .contact-card {
+    background: white; border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(46,107,44,.12);
+    padding: 32px; margin: 32px 0; text-align: center;
+  }
+  .contact-card .avatar {
+    width: 80px; height: 80px; border-radius: 50%;
+    background: linear-gradient(135deg, #2e6b2c, #4a8c52);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2rem; margin: 0 auto 16px; color: white;
+  }
+  .contact-card h3 { font-size: 1.5rem; margin-bottom: 4px; }
+  .contact-card .title { color: #7a9a7a; margin-bottom: 20px; }
+  .contact-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .contact-link {
+    display: flex; align-items: center; gap: 8px;
+    background: #f0f7f0; padding: 10px 20px; border-radius: 25px;
+    text-decoration: none; color: #2e6b2c; font-weight: 500;
+    transition: all .2s;
+  }
+  .contact-link:hover { background: #2e6b2c; color: white; }
+  .faq-item {
+    background: white; border-radius: 12px; margin-bottom: 12px;
+    overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.06);
+  }
+  .faq-q {
+    padding: 16px 20px; cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center;
+    font-weight: 600; color: #2d3a2d;
+  }
+  .faq-q:hover { background: #f0f7f0; }
+  .faq-a { padding: 0 20px 16px; color: #4a5a4a; display: none; }
+  .faq-item.open .faq-a { display: block; }
+  .faq-item.open .faq-q { background: #f0f7f0; color: #2e6b2c; }
+  .arrow { font-size: 1.2rem; transition: transform .2s; }
+  .faq-item.open .arrow { transform: rotate(90deg); }
+  .tip {
+    background: #fff3cd; border-left: 4px solid #ffc107;
+    border-radius: 0 8px 8px 0; padding: 14px 18px; margin: 16px 0;
+  }
+  footer {
+    background: #2d3a2d; color: #9abf9a; text-align: center;
+    padding: 20px; font-size: .85rem;
+  }
+  footer a { color: #6abf6a; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<header>
+  <div style="font-size:3rem;margin-bottom:8px">🦁</div>
+  <h1>Zoo Rescue</h1>
+  <p>Hỗ Trợ · Support Center</p>
+  <span class="badge">vn.airbox.zoorescue</span>
+</header>
+
+<div class="container">
+
+  <!-- CONTACT -->
+  <div class="contact-card">
+    <div class="avatar">🧑‍💻</div>
+    <h3>Lộc Phạm</h3>
+    <p class="title">Developer · Airbox Studio</p>
+    <div class="contact-links">
+      <a class="contact-link" href="mailto:ailinh.thn@gmail.com">
+        📧 ailinh.thn@gmail.com
+      </a>
+      <a class="contact-link" href="tel:+84865321368">
+        📞 +84 865 321 368
+      </a>
+    </div>
+  </div>
+
+  <p style="text-align:center;color:#7a9a7a;margin-top:-16px;margin-bottom:32px;font-size:.9rem">
+    Chúng tôi trả lời trong vòng 24–48 giờ · We reply within 24–48 hours
+  </p>
+
+  <!-- FAQ VI -->
+  <h2>❓ Câu Hỏi Thường Gặp (Tiếng Việt)</h2>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">
+      Tiến trình của tôi bị mất sau khi cập nhật game? <span class="arrow">›</span>
+    </div>
+    <div class="faq-a">
+      Tiến trình được lưu trên thiết bị qua bộ nhớ cục bộ. Nếu bạn xóa và cài lại app,
+      tiến trình sẽ mất. Hiện tại chúng tôi chưa hỗ trợ cloud save — chức năng này
+      đang trong kế hoạch phát triển. Rất mong bạn thông cảm!
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">
+      Làm thế nào để tắt quảng cáo? <span class="arrow">›</span>
+    </div>
+    <div class="faq-a">
+      Chúng tôi đang phát triển phiên bản trả phí không có quảng cáo. Hiện tại,
+      quảng cáo giúp chúng tôi duy trì game miễn phí. Cảm ơn bạn đã ủng hộ! 🙏
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">
+      Game bị đơ / crash khi chơi? <span class="arrow">›</span>
+    </div>
+    <div class="faq-a">
+      <div class="tip">Hãy thử: Thoát hoàn toàn app → Khởi động lại → Mở lại game.</div>
+      Nếu vẫn còn lỗi, vui lòng email cho chúng tôi kèm thông tin:
+      loại thiết bị (ví dụ: iPhone 15), phiên bản iOS, và mô tả lỗi xảy ra ở màn chơi nào.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">
+      Màn chơi quá khó, có gợi ý không? <span class="arrow">›</span>
+    </div>
+    <div class="faq-a">
+      Game có hệ thống gợi ý tự động — một bàn tay sẽ chỉ cho bạn bước đi tiếp theo
+      sau vài giây không thao tác ở màn đầu tiên có màn chơi đó. Nếu bí hoàn toàn,
+      bạn có thể dùng nút "Đi lại" để hoàn tác bước vừa rồi!
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">
+      Làm sao để có thêm xu? <span class="arrow">›</span>
+    </div>
+    <div class="faq-a">
+      Bạn nhận được xu khi vượt màn lần đầu và khi đạt sao cao hơn trước.
+      Xu dùng để mua tính năng "Đi lại" và "Thêm bệ an toàn".
+    </div>
+  </div>
+
+  <!-- FAQ EN -->
+  <h2>❓ Frequently Asked Questions (English)</h2>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">
+      My progress was lost after reinstalling. Can I recover it? <span class="arrow">›</span>
+    </div>
+    <div class="faq-a">
+      Progress is saved locally on your device. Uninstalling the app clears local storage,
+      so progress cannot be recovered. Cloud save is on our roadmap — sorry for the inconvenience!
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">
+      How do I remove ads? <span class="arrow">›</span>
+    </div>
+    <div class="faq-a">
+      A paid ad-free version is in development. For now, ads help us keep the game free for everyone.
+      Thank you for your support! 🙏
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">
+      The game crashes. What should I do? <span class="arrow">›</span>
+    </div>
+    <div class="faq-a">
+      <div class="tip">Try: Force-quit the app → Restart your device → Reopen the game.</div>
+      If crashes continue, email us with your device model, iOS version, and which level it happens on.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">
+      A level seems impossible. Any tips? <span class="arrow">›</span>
+    </div>
+    <div class="faq-a">
+      The game includes an auto-hint system — a hand will point to the next move after a few
+      idle seconds on the first few levels. You can also use the "Undo" button to reverse your
+      last move!
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Airbox · Zoo Rescue ·
+    <a href="privacy.html">Privacy Policy</a>
+  </p>
+</footer>
+
+<script>
+function toggle(el) {
+  el.parentElement.classList.toggle('open');
+}
+</script>
+</body>
+</html>
